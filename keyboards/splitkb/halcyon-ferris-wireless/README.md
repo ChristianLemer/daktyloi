@@ -262,7 +262,7 @@ writes are yours.
 `west update` is resumable — if it looks stuck at `Compressing objects: 0%`, it is not;
 git sits there a long time on the larger repos before the counter moves.
 
-The Zephyr workspace lives outside the repo, in `~/.cache/orpheus/zmk-west`, shared by
+The Zephyr workspace lives outside the repo, in `~/.cache/daktyloi/zmk-west`, shared by
 every worktree: each one mounts its own `config/` over it and gets its own `build/`, so a
 new worktree builds without fetching Zephyr again. Only `build/` lands in the repo, and it
 is in `.gitignore`.

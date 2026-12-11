@@ -1,4 +1,4 @@
-# 🎵 Orpheus
+# 🖐️ Daktyloi
 
 _Personal keymap configurations for 40% mechanical keyboards — and an account of why they look the way they do._
 
@@ -159,4 +159,4 @@ worth reading first.
 
 ---
 
-> _As Orpheus' music could move stones, these keymaps aim to make code flow effortlessly._
+> _Daktyloi — the Dactyls of Mount Ida, ten smiths named for the fingers, five to each hand. These keymaps aim to make code flow effortlessly._

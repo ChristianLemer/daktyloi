@@ -1,7 +1,7 @@
 /*
  * Halcyon Ferris — la disposition 34 touches. Ce fichier en est la source :
  * le SVG et l'audit de keyboards/splitkb/ en découlent.
- * Intention et raisonnement : ChristianLemer/orpheus, keyboards/splitkb/
+ * Intention et raisonnement : ChristianLemer/daktyloi, keyboards/splitkb/
  *
  * Portée de Vial touche pour touche en septembre 2026. Ce qui y était vide est
  * resté vide.

@@ -110,7 +110,7 @@ mod_display_epaper_cityscape` says what is physically mounted on that half. Chan
 module, change the line — otherwise the firmware does not match the board.
 
 **Never commit west's directories.** `local` keeps the west workspace in
-`~/.cache/orpheus/zmk-west`, but a `west update` run by hand inside `zmk/` drops
+`~/.cache/daktyloi/zmk-west`, but a `west update` run by hand inside `zmk/` drops
 `zephyr/`, `zmk/`, `modules/`, `optional/` and `zmk-halcyon-module/` there — about 3 GB.
 They are all in `zmk/.gitignore`; a `git add -A` that swept them in has already happened
 once.
@@ -196,10 +196,10 @@ lasts.
 When running inside cmux, set up the workspace at session start:
 
 ```bash
-cmux rename-workspace --workspace "${CMUX_WORKSPACE_ID}" -- "Orpheus"
+cmux rename-workspace --workspace "${CMUX_WORKSPACE_ID}" -- "Daktyloi"
 cmux workspace-action --action color --workspace "${CMUX_WORKSPACE_ID}" --color purple
 ```
 
 ---
 
-> _Orpheus — the legendary musician whose art could move stones. These keymaps aim to make code flow effortlessly._
+> _Daktyloi — the Dactyls of Mount Ida, ten smiths named for the fingers, five to each hand. These keymaps aim to make code flow effortlessly._

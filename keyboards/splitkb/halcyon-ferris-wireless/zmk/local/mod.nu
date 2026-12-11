@@ -37,7 +37,7 @@ const IMAGE = "docker.io/zmkfirmware/zmk-build-arm:stable"
 # les worktrees : chacun y monte son config/ et y reçoit son build/, sans
 # retélécharger Zephyr. Un worktree qui change west.yml met à jour l espace
 # commun en lançant local setup.
-def espace [] { $env.HOME | path join ".cache/orpheus/zmk-west" }
+def espace [] { $env.HOME | path join ".cache/daktyloi/zmk-west" }
 
 # Lance une commande dans l image : l espace commun sur /zmk, le config/ et le
 # build/ de ce worktree par-dessus. Podman sans privilèges : le root du conteneur
