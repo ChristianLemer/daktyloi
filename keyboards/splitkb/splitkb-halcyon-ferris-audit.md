@@ -1,6 +1,6 @@
 # Halcyon Ferris — Audit du keymap
 
-*Audit initial : 10 mai 2026. Rafraîchi : 6 septembre 2026. Source passée à ZMK : 26 septembre 2026.*
+*Audit initial : 10 mai 2026. Rafraîchi : 6 septembre 2026. Source passée à ZMK : 26 septembre 2026. Touches voix : 11 décembre 2026.*
 *Source : `keyboards/splitkb/halcyon-ferris-wireless/zmk/config/halcyon_ferris.keymap`. Firmware : ZMK, un dongle central et deux moitiés sans fil.*
 
 L'analyse d'origine a eu lieu lors de la session « keyboard / trackball » du 10 mai, en lecture conjointe via Vial Web (vial.rocks) puis sur le `.vil` exporté. Le raisonnement de fond est conservé tel quel ; le snapshot et l'état des actions ont été remis à jour sur le keymap courant.
@@ -32,14 +32,14 @@ Z       X       C       V       B            N       M       ,       .       /
 ```
 1       2       3       4       5            6       7       8       9       0
 Tab⇧    Esc⌃    Bksp⌥   Enter⌘  Del          ←       ↓⌘      ↑⌥      →⌃      —⇧
-PrtSc   —       —       —       Ins          Home    PgDn    PgUp    End     Pause
+PrtSc   —       —       —       Ins          Home    PgDn    PgUp    End     F13
 ```
 
 La position de `;` porte un Shift simple (`&kp RSHFT`), qui agit dès le tap.
 
 (les home row mods sont conservées ici : Tab=tap / ⇧=hold sur A, etc.)
 
-Couche dense, bien pensée : nombres en top row, touches d'édition en home row gauche, flèches vim en home row droite. **La rangée du bas, longtemps vide, est désormais occupée** : navigation par page à droite (Home/PgDn/PgUp/End/Pause), PrtSc à gauche à côté d'Insert. Le déplacement au caractère et le déplacement à la page sont ainsi sur deux rangées adjacentes, même main.
+Couche dense, bien pensée : nombres en top row, touches d'édition en home row gauche, flèches vim en home row droite. **La rangée du bas, longtemps vide, est désormais occupée** : navigation par page à droite (Home/PgDn/PgUp/End), PrtSc à gauche à côté d'Insert. `F13`, au bout de la rangée, se tient pour dicter : Hyprland lance la dictée à l'appui et l'arrête au relâchement. Elle remplace Pause depuis le 11 décembre 2026. Le déplacement au caractère et le déplacement à la page sont ainsi sur deux rangées adjacentes, même main.
 
 ### Layer 2 — SYMBOLS (hold `&mo SYM`, pouce extérieur droit)
 
@@ -65,11 +65,13 @@ Opérateurs maths à gauche (= + _ -), ponctuations rares à droite (~ ' " ` |),
 
 ```
 —       —       —       —       —            —       —       —       —       —
-—       BTN2    BTN3    BTN1    —            ←       ↓       ↑       →       —
-—       —       —       —       —            WH←     WH↓     WH↑     WH→     —
+—       BTN2    BTN3    BTN1    —            ←       ↓       ↑       →       ⇧
+F14     F15     —       —       —            WH←     WH↓     WH↑     WH→     —
 ```
 
 Clic gauche/middle/droit sur S/D/F en home row. Curseur sur la home row droite (vim). Molette sur la bottom row droite.
+
+`F14` lance la synthèse vocale de la dernière réponse, un second appui la fait taire ; `F15`, à côté, lit le presse-papiers. Le Shift nu de la home row droite sert au Shift + clic. `F13` à `F15` sont des touches nues, sans état de verrou : le rôle leur vient de Hyprland, qui les lie par code (191 à 193).
 
 *(La position supérieure droite pointait vers `M15`, une macro vide — touche morte. Déliée le 6 septembre 2026.)*
 

@@ -270,7 +270,7 @@
     <g transform="translate(598, 214)"><rect width="52" height="48" rx="6" fill="#fde0cc" filter="url(#shadow)" stroke="#e06520" stroke-width="0.5"/><text x="26" y="30" text-anchor="middle" font-size="11" fill="#2d3436">PgDn</text></g>
     <g transform="translate(656, 208)"><rect width="52" height="48" rx="6" fill="#fde0cc" filter="url(#shadow)" stroke="#e06520" stroke-width="0.5"/><text x="26" y="30" text-anchor="middle" font-size="11" fill="#2d3436">PgUp</text></g>
     <g transform="translate(714, 214)"><rect width="52" height="48" rx="6" fill="#fde0cc" filter="url(#shadow)" stroke="#e06520" stroke-width="0.5"/><text x="26" y="30" text-anchor="middle" font-size="11" fill="#2d3436">End</text></g>
-    <g transform="translate(772, 222)"><rect width="52" height="48" rx="6" fill="#fde0cc" filter="url(#shadow)" stroke="#e06520" stroke-width="0.5"/><text x="26" y="30" text-anchor="middle" font-size="11" fill="#2d3436">Pause</text></g>
+    <g transform="translate(772, 222)"><rect width="52" height="48" rx="6" fill="#fde0cc" filter="url(#shadow)" stroke="#e06520" stroke-width="0.5"/><text x="26" y="24" text-anchor="middle" font-size="10" fill="#2d3436">Dictate</text><text x="26" y="38" text-anchor="middle" font-size="8" fill="#2d3436">F13 hold</text></g>
     <!-- RIGHT thumbs: Nav ★ revealed, Sym colored -->
     <g transform="translate(556, 294)"><rect width="56" height="44" rx="8" fill="#f0b898" filter="url(#shadow)" stroke="#2e7d32" stroke-width="2.5"/><text x="28" y="24" text-anchor="middle" font-size="10" fill="#2d3436">Space</text><rect x="7" y="30" width="42" height="12" rx="6" fill="#e06520"/><text x="28" y="39" text-anchor="middle" font-size="7" fill="white" font-weight="700">★ Nav</text></g>
     <g transform="translate(620, 286)"><rect width="56" height="44" rx="8" fill="#c5d68a" filter="url(#shadow)" stroke="#dee2e6" stroke-width="0.5"/><rect x="10" y="30" width="36" height="12" rx="6" fill="#5a9e10"/><text x="28" y="39" text-anchor="middle" font-size="7" fill="white" font-weight="600">Sym.</text></g>
@@ -422,9 +422,9 @@
     <g transform="translate(171, 152)"><rect width="52" height="48" rx="6" fill="#e070e0" filter="url(#shadow)" stroke="#c026d3" stroke-width="0.5"/><text x="26" y="24" text-anchor="middle" font-size="10" fill="#c026d3">Mid</text><text x="26" y="38" text-anchor="middle" font-size="9" fill="#c026d3">Click</text></g>
     <g transform="translate(229, 158)"><rect width="52" height="48" rx="6" fill="#e070e0" filter="url(#shadow)" stroke="#c026d3" stroke-width="0.5"/><text x="26" y="24" text-anchor="middle" font-size="10" fill="#c026d3">Left</text><text x="26" y="38" text-anchor="middle" font-size="9" fill="#c026d3">Click</text></g>
     <g transform="translate(287, 166)"><rect width="52" height="48" rx="6" fill="#f5f5f5" stroke="#e0e0e0" stroke-width="0.5" opacity="0.4"/></g>
-    <!-- LEFT row 2 (ghost) -->
-    <g transform="translate(55, 222)"><rect width="52" height="48" rx="6" fill="#f5f5f5" stroke="#e0e0e0" stroke-width="0.5" opacity="0.4"/></g>
-    <g transform="translate(113, 214)"><rect width="52" height="48" rx="6" fill="#f5f5f5" stroke="#e0e0e0" stroke-width="0.5" opacity="0.4"/></g>
+    <!-- LEFT row 2: read aloud -->
+    <g transform="translate(55, 222)"><rect width="52" height="48" rx="6" fill="#e070e0" filter="url(#shadow)" stroke="#c026d3" stroke-width="0.5"/><text x="26" y="24" text-anchor="middle" font-size="10" fill="#c026d3">Read</text><text x="26" y="38" text-anchor="middle" font-size="8" fill="#c026d3">F14</text></g>
+    <g transform="translate(113, 214)"><rect width="52" height="48" rx="6" fill="#e070e0" filter="url(#shadow)" stroke="#c026d3" stroke-width="0.5"/><text x="26" y="24" text-anchor="middle" font-size="10" fill="#c026d3">Clip</text><text x="26" y="38" text-anchor="middle" font-size="8" fill="#c026d3">F15</text></g>
     <g transform="translate(171, 208)"><rect width="52" height="48" rx="6" fill="#f5f5f5" stroke="#e0e0e0" stroke-width="0.5" opacity="0.4"/></g>
     <g transform="translate(229, 214)"><rect width="52" height="48" rx="6" fill="#f5f5f5" stroke="#e0e0e0" stroke-width="0.5" opacity="0.4"/></g>
     <g transform="translate(287, 222)"><rect width="52" height="48" rx="6" fill="#f5f5f5" stroke="#e0e0e0" stroke-width="0.5" opacity="0.4"/></g>
@@ -432,18 +432,18 @@
     <g transform="translate(203, 286)"><rect width="56" height="44" rx="8" fill="#30d0e0" filter="url(#shadow)" stroke="#dee2e6" stroke-width="0.5"/><rect x="10" y="30" width="36" height="12" rx="6" fill="#0891b2"/><text x="28" y="39" text-anchor="middle" font-size="7" fill="white" font-weight="600">Oper.</text></g>
     <g transform="translate(267, 294)"><rect width="56" height="44" rx="8" fill="#e040e0" filter="url(#shadow)" stroke="#00695c" stroke-width="2.5"/><text x="28" y="24" text-anchor="middle" font-size="10" fill="#2d3436">CapsLk</text><rect x="7" y="30" width="42" height="12" rx="6" fill="#c026d3"/><text x="28" y="39" text-anchor="middle" font-size="7" fill="white" font-weight="700">★ Mouse</text></g>
 
-    <!-- RIGHT row 0: M15 -->
+    <!-- RIGHT row 0 (ghost) -->
     <g transform="translate(540, 110)"><rect width="52" height="48" rx="6" fill="#f5f5f5" stroke="#e0e0e0" stroke-width="0.5" opacity="0.4"/></g>
     <g transform="translate(598, 102)"><rect width="52" height="48" rx="6" fill="#f5f5f5" stroke="#e0e0e0" stroke-width="0.5" opacity="0.4"/></g>
     <g transform="translate(656, 96)"><rect width="52" height="48" rx="6" fill="#f5f5f5" stroke="#e0e0e0" stroke-width="0.5" opacity="0.4"/></g>
     <g transform="translate(714, 102)"><rect width="52" height="48" rx="6" fill="#f5f5f5" stroke="#e0e0e0" stroke-width="0.5" opacity="0.4"/></g>
-    <g transform="translate(772, 110)"><rect width="52" height="48" rx="6" fill="#e070e0" filter="url(#shadow)" stroke="#c026d3" stroke-width="0.5"/><text x="26" y="30" text-anchor="middle" font-size="10" fill="#c026d3">M15</text></g>
+    <g transform="translate(772, 110)"><rect width="52" height="48" rx="6" fill="#f5f5f5" stroke="#e0e0e0" stroke-width="0.5" opacity="0.4"/></g>
     <!-- RIGHT row 1: cursor -->
     <g transform="translate(540, 166)"><rect width="52" height="48" rx="6" fill="#e070e0" filter="url(#shadow)" stroke="#c026d3" stroke-width="0.5"/><text x="26" y="30" text-anchor="middle" font-size="16" fill="#c026d3">◀</text></g>
     <g transform="translate(598, 158)"><rect width="52" height="48" rx="6" fill="#e070e0" filter="url(#shadow)" stroke="#c026d3" stroke-width="0.5"/><text x="26" y="30" text-anchor="middle" font-size="16" fill="#c026d3">▼</text></g>
     <g transform="translate(656, 152)"><rect width="52" height="48" rx="6" fill="#e070e0" filter="url(#shadow)" stroke="#c026d3" stroke-width="0.5"/><text x="26" y="30" text-anchor="middle" font-size="16" fill="#c026d3">▲</text></g>
     <g transform="translate(714, 158)"><rect width="52" height="48" rx="6" fill="#e070e0" filter="url(#shadow)" stroke="#c026d3" stroke-width="0.5"/><text x="26" y="30" text-anchor="middle" font-size="16" fill="#c026d3">▶</text></g>
-    <g transform="translate(772, 166)"><rect width="52" height="48" rx="6" fill="#f5f5f5" stroke="#e0e0e0" stroke-width="0.5" opacity="0.4"/></g>
+    <g transform="translate(772, 166)"><rect width="52" height="48" rx="6" fill="#e070e0" filter="url(#shadow)" stroke="#c026d3" stroke-width="0.5"/><text x="26" y="30" text-anchor="middle" font-size="16" fill="#c026d3">⇧</text></g>
     <!-- RIGHT row 2: scroll -->
     <g transform="translate(540, 222)"><rect width="52" height="48" rx="6" fill="#e070e0" filter="url(#shadow)" stroke="#c026d3" stroke-width="0.5" opacity="0.7"/><text x="26" y="20" text-anchor="middle" font-size="8" fill="#c026d3">Scroll</text><text x="26" y="36" text-anchor="middle" font-size="14" fill="#c026d3">◀</text></g>
     <g transform="translate(598, 214)"><rect width="52" height="48" rx="6" fill="#e070e0" filter="url(#shadow)" stroke="#c026d3" stroke-width="0.5" opacity="0.7"/><text x="26" y="20" text-anchor="middle" font-size="8" fill="#c026d3">Scroll</text><text x="26" y="36" text-anchor="middle" font-size="14" fill="#c026d3">▼</text></g>
@@ -457,6 +457,7 @@
     <text x="55" y="355" font-size="11" fill="#c026d3" font-weight="600">Like a split trackball:</text>
     <text x="55" y="373" font-size="11" fill="#c026d3">Left click = index (natural). Right click = ring. Middle = middle. Intuitive mapping.</text>
     <text x="55" y="391" font-size="11" fill="#c026d3">Right hand = cursor on home row (same positions as Nav arrows), scroll one row below.</text>
-    <text x="55" y="420" font-size="11" fill="#c026d3" font-weight="600" font-style="italic">All 4 thumbs revealed. 34 keys, infinite possibilities.</text>
+    <text x="55" y="409" font-size="11" fill="#c026d3">F14 reads the last answer aloud (again to stop); F15 reads the clipboard.</text>
+    <text x="55" y="432" font-size="11" fill="#c026d3" font-weight="600" font-style="italic">All 4 thumbs revealed. 34 keys, infinite possibilities.</text>
   </g>
 </svg>
