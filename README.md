@@ -1,5 +1,7 @@
 # 🖐️ Daktyloi
 
+**These keymaps aim to make code flow effortlessly.**
+
 _Personal keymap configurations for 40% mechanical keyboards — and an account of why they look the way they do._
 
 `34 keys` · `5 layers` · `home-row mods on both hands` · `12 boards since 2022` · `ZMK · QMK · Vial · VIA`
@@ -159,4 +161,4 @@ worth reading first.
 
 ---
 
-> _Daktyloi — the Dactyls of Mount Ida, ten smiths named for the fingers, five to each hand. These keymaps aim to make code flow effortlessly._
+> _Daktyloi — the Dactyls of Mount Ida, ten smiths named for the fingers, five to each hand._
