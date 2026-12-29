@@ -71,16 +71,17 @@ for four months.
 
 ## Who Says What
 
-Two documents cover the Halcyon layout, and each owns one job:
+Three documents cover the Halcyon layout, and each owns one job:
 
 | Document | Owns |
 |---|---|
-| `README.md` | the argument — why the layout exists, what it costs, what is in the repo |
+| `INTENTION.md` | the premise — why the layout exists, and what it depends on |
+| `README.md` | the account — how it got here, what it costs, what is in the repo |
 | `…-audit.md` | the reasoning — snapshot, weaknesses, open leads, in full |
 
 The mechanics belong to the annotated SVG, which teaches them panel by panel; prose that
-re-narrates the diagram is prose to cut. When the same idea appears in two of the three,
-one of them is wrong.
+re-narrates the diagram is prose to cut. When the same idea appears in two of them,
+one is wrong.
 
 ## Commits
 

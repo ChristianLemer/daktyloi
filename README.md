@@ -69,21 +69,10 @@ running between them are simply nicer to look at and to work beside. It cost the
 editing Vial allowed. The layout is now a file that is compiled and flashed, which is also
 what makes it the single source the diagrams are drawn from.
 
-## The premise
+## Why
 
-A conventional keyboard gives you about 100 keys and asks your hands to travel. A 34-key
-board gives you 34 and asks your firmware to think. Neither is obviously right — the
-question is where you want the complexity to sit.
-
-Put it in the hardware and every character has its own key, at the cost of reaching for
-most of them. Put it in the firmware and your fingers stay home, at the cost of holding
-something down to reach half the alphabet's neighbours. This repo is the second bet, taken
-about as far as it goes.
-
-The bet only pays if two things hold. **Your fingers must never leave home position** —
-otherwise you have traded reaching for reaching-plus-thinking, which is worse. And **every
-layer must be reachable by a thumb** — the strongest, least busy digit, the one not
-carrying any letters. Both constraints do most of the design work for you.
+This layout is a bet: fewer keys, and a firmware that does the thinking.
+[INTENTION.md](INTENTION.md) says why, and the two conditions it depends on.
 
 ## What it costs
 
